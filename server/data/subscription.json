@@ -34,6 +34,82 @@
         "startAt": "2026-12-03T06:12:34.565Z",
         "endAt": "2027-12-03T06:12:34.565Z"
       }
+    },
+    "c8d9a5bc2aedd8f5cb264d485750f97d": {
+      "id": "c8d9a5bc2aedd8f5cb264d485750f97d",
+      "planId": "business",
+      "billing": "yearly",
+      "order": {
+        "unit": 25,
+        "months": 12,
+        "addonUnit": 20,
+        "planSubtotal": 300,
+        "addonSubtotal": 240,
+        "subtotal": 540,
+        "tax": 97.2,
+        "total": 637.2
+      },
+      "withAddon": true,
+      "status": "paid",
+      "createdAt": "2026-12-03T15:05:58.785Z",
+      "expiresAt": "2026-12-03T15:15:58.785Z",
+      "codeHash": "c9192b497fd913d10d86e3df3ab837e0b6881976103bfe95740e56df2bab7fc0",
+      "codeExpiresAt": "2026-12-03T15:10:58.785Z",
+      "codeSentAt": "2026-12-03T15:05:58.785Z",
+      "attempts": 0,
+      "paidAt": "2026-12-03T15:06:03.203Z",
+      "subscription": {
+        "planId": "business",
+        "billing": "yearly",
+        "amountPaid": 637.2,
+        "monthlyRate": 45,
+        "addons": [
+          {
+            "planId": "business",
+            "name": "Business Plus",
+            "unit": 20,
+            "charge": 240,
+            "addedAt": "2026-12-03T15:06:03.203Z"
+          }
+        ],
+        "orderId": "C8D9A5BC",
+        "startAt": "2026-12-03T15:06:03.203Z",
+        "endAt": "2027-12-03T15:06:03.203Z"
+      }
+    },
+    "205b1b29233bd917372b96bdf58a2351": {
+      "id": "205b1b29233bd917372b96bdf58a2351",
+      "planId": "enterprise",
+      "billing": "yearly",
+      "order": {
+        "unit": 79,
+        "months": 12,
+        "addonUnit": 0,
+        "planSubtotal": 948,
+        "addonSubtotal": 0,
+        "subtotal": 948,
+        "tax": 170.64,
+        "total": 1118.64
+      },
+      "withAddon": false,
+      "status": "paid",
+      "createdAt": "2026-12-03T15:06:17.184Z",
+      "expiresAt": "2026-12-03T15:16:17.184Z",
+      "codeHash": "9e7444ce779c751f3c5aba122b133213222514fec90359493ee4c62bc0b7c820",
+      "codeExpiresAt": "2026-12-03T15:11:17.184Z",
+      "codeSentAt": "2026-12-03T15:06:17.184Z",
+      "attempts": 0,
+      "paidAt": "2026-12-03T15:06:21.985Z",
+      "subscription": {
+        "planId": "enterprise",
+        "billing": "yearly",
+        "amountPaid": 1118.64,
+        "monthlyRate": 79,
+        "addons": [],
+        "orderId": "205B1B29",
+        "startAt": "2026-12-03T15:06:21.985Z",
+        "endAt": "2027-12-03T15:06:21.985Z"
+      }
     }
   },
   "history": [
@@ -48,6 +124,38 @@
       "endAt": "2027-12-03T06:12:34.565Z",
       "status": "deactivated",
       "deactivatedAt": "2026-12-03T06:14:05.349Z",
+      "reason": "logout"
+    },
+    {
+      "planId": "business",
+      "billing": "yearly",
+      "amountPaid": 637.2,
+      "monthlyRate": 45,
+      "addons": [
+        {
+          "planId": "business",
+          "name": "Business Plus",
+          "unit": 20,
+          "charge": 240,
+          "addedAt": "2026-12-03T15:06:03.203Z"
+        }
+      ],
+      "orderId": "C8D9A5BC",
+      "startAt": "2026-12-03T15:06:03.203Z",
+      "endAt": "2027-12-03T15:06:03.203Z",
+      "status": "replaced"
+    },
+    {
+      "planId": "enterprise",
+      "billing": "yearly",
+      "amountPaid": 1118.64,
+      "monthlyRate": 79,
+      "addons": [],
+      "orderId": "205B1B29",
+      "startAt": "2026-12-03T15:06:21.985Z",
+      "endAt": "2027-12-03T15:06:21.985Z",
+      "status": "deactivated",
+      "deactivatedAt": "2026-12-03T15:07:15.445Z",
       "reason": "logout"
     }
   ]

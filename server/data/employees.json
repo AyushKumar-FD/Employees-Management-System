@@ -1,32 +1,6 @@
 {
-  "nextId": 11,
+  "nextId": 12,
   "employees": [
-    {
-      "id": 1,
-      "name": "Leanne Graham",
-      "username": "Bret",
-      "email": "Sincere@april.biz",
-      "phone": "1-770-736-8031 x56442",
-      "city": "Gwenborough",
-      "website": "hildegard.org",
-      "photo": "https://randomuser.me/api/portraits/men/21.jpg",
-      "jobTitle": "Product Designer",
-      "employeeType": "Full-Time",
-      "department": "Design",
-      "workLocation": "Onsite",
-      "manager": "",
-      "status": "Active",
-      "joiningDate": "2026-12-25",
-      "systemAccess": false,
-      "certifications": [],
-      "salary": "15000",
-      "payFrequency": "Monthly",
-      "workSchedule": "Mon - Fri",
-      "shiftStart": "09:00",
-      "shiftEnd": "17:00",
-      "createdAt": "2026-12-03T06:04:57.374Z",
-      "updatedAt": "2026-12-03T06:11:31.018Z"
-    },
     {
       "id": 2,
       "name": "Ervin Howell",
@@ -251,6 +225,28 @@
       "shiftStart": "09:00",
       "shiftEnd": "17:00",
       "createdAt": "2026-12-03T06:04:57.375Z"
+    },
+    {
+      "name": "sdfghj",
+      "email": "ayush123@kumar.com",
+      "phone": "12345678",
+      "jobTitle": "234567",
+      "employeeType": "Full-Time",
+      "department": "Engineering",
+      "workLocation": "Hybrid",
+      "manager": "",
+      "payFrequency": "Monthly",
+      "workSchedule": "Mon - Fri",
+      "shiftStart": "09:00",
+      "shiftEnd": "17:00",
+      "salary": "1234567",
+      "joiningDate": "2026-12-03",
+      "status": "Active",
+      "systemAccess": true,
+      "certifications": [],
+      "id": 11,
+      "createdAt": "2026-12-03T15:05:07.854Z",
+      "photo": ""
     }
   ]
 }
