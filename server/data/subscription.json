@@ -1,0 +1,54 @@
+{
+  "active": null,
+  "sessions": {
+    "5e93936ad6237c963bd26bdbd99531dd": {
+      "id": "5e93936ad6237c963bd26bdbd99531dd",
+      "planId": "enterprise",
+      "billing": "yearly",
+      "order": {
+        "unit": 79,
+        "months": 12,
+        "addonUnit": 0,
+        "planSubtotal": 948,
+        "addonSubtotal": 0,
+        "subtotal": 948,
+        "tax": 170.64,
+        "total": 1118.64
+      },
+      "withAddon": false,
+      "status": "paid",
+      "createdAt": "2026-12-03T06:12:29.032Z",
+      "expiresAt": "2026-12-03T06:22:29.032Z",
+      "codeHash": "2de2a2ade5497035b119fd946704581a213da6c909cbf79b5ddd519012bba051",
+      "codeExpiresAt": "2026-12-03T06:17:29.032Z",
+      "codeSentAt": "2026-12-03T06:12:29.032Z",
+      "attempts": 0,
+      "paidAt": "2026-12-03T06:12:34.565Z",
+      "subscription": {
+        "planId": "enterprise",
+        "billing": "yearly",
+        "amountPaid": 1118.64,
+        "monthlyRate": 79,
+        "addons": [],
+        "orderId": "5E93936A",
+        "startAt": "2026-12-03T06:12:34.565Z",
+        "endAt": "2027-12-03T06:12:34.565Z"
+      }
+    }
+  },
+  "history": [
+    {
+      "planId": "enterprise",
+      "billing": "yearly",
+      "amountPaid": 1118.64,
+      "monthlyRate": 79,
+      "addons": [],
+      "orderId": "5E93936A",
+      "startAt": "2026-12-03T06:12:34.565Z",
+      "endAt": "2027-12-03T06:12:34.565Z",
+      "status": "deactivated",
+      "deactivatedAt": "2026-12-03T06:14:05.349Z",
+      "reason": "logout"
+    }
+  ]
+}
