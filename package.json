@@ -16,6 +16,7 @@
     "@animate-ui/react": "^2.4.6",
     "@reduxjs/toolkit": "^2.15.0",
     "@tanstack/react-query": "^5.108.2",
+    "@vercel/speed-insights": "^2.1.1",
     "axios": "^1.7.9",
     "gsap": "^3.12.7",
     "json-server": "^1.0.0-beta.15",
